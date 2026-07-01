@@ -1,0 +1,296 @@
+gui:
+  wanderer:
+    title: "<gradient:#5A189A:#9D4EDD:#C77DFF><bold>✦ Ghost Wanderer ✦</bold></gradient>"
+    filler:
+      name: "<#3C096C> "
+      lore: []
+    glass:
+      name: "<#D946EF><bold>???</bold>"
+      lore:
+        - "<#9D4EDD>Mist coils around a hidden relic..."
+        - "<#C026D3>Click to reveal your discount"
+        - ""
+        - "<#A855F7><italic>Value beyond measure</italic>"
+    sold:
+      name: "<#5A189A><italic>Acquired</italic>"
+      lore:
+        - "<#7B2CBF>This gift has already been claimed"
+    revealed:
+      lore:
+        - ""
+        - "<#9D4EDD>Was: <strikethrough><#C084FC>{old_price}</strikethrough>"
+        - "<#D946EF>Now: <bold>{new_price}</bold>"
+        - "<#A855F7>Wanderer's discount: <#D946EF>{discount}%"
+        - ""
+        - "<#C026D3>▶ Click to claim"
+    info:
+      name: "<#C026D3><bold>✦ Wanderer's Ember ✦</bold>"
+      lore:
+        - "<#7E22CE><italic>He emerges from the mist...</italic>"
+        - "<#9D4EDD>and vanishes, leaving rare gifts."
+        - ""
+        - "<#A855F7>Touch the purple pane —"
+        - "<#D946EF>reveal your personal discount."
+        - ""
+        - "<#7E22CE>Gifts renew in:"
+        - "<#D946EF><bold>{time_remaining}</bold>"
+        - ""
+        - "<#3C096C><italic>Do not tarry. The wanderer waits for no one.</italic>"
+      time_hours: "{hours}h {minutes}m {seconds}s"
+      time_minutes: "{minutes}m {seconds}s"
+      time_seconds: "{seconds}s"
+
+shop:
+  items:
+    netherite_sword:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Blade of Forgotten Ages</bold></gradient>"
+      description:
+        - "<#7B2CBF>Forged in the shadow of the Nether"
+        - "<#5A189A>★ <#C77DFF>Elite-tier relic"
+    netherite_pickaxe:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Abyss Pickaxe</bold></gradient>"
+      description:
+        - "<#9D4EDD>Splits the world with phantom fury"
+    netherite_axe:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Purple Storm Axe</bold></gradient>"
+      description:
+        - "<#7B2CBF>Every strike echoes ancient magic"
+    netherite_shovel:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Phantom Sands Shovel</bold></gradient>"
+      description:
+        - "<#C77DFF>A collector's rare tool"
+    netherite_helmet:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Mist Wanderer Helm</bold></gradient>"
+      description:
+        - "<#7B2CBF>Protection that defies time"
+    netherite_chestplate:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Eternal Night Chestplate</bold></gradient>"
+      description:
+        - "<#9D4EDD>Heart guarded by purple aura"
+        - "<#E0AAFF>★★★ <#C77DFF>Legendary armor"
+    netherite_leggings:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Eclipse Leggings</bold></gradient>"
+      description:
+        - "<#9D4EDD>Darkness embraces every step"
+    netherite_boots:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Ether Path Boots</bold></gradient>"
+      description:
+        - "<#7B2CBF>Steps leave envy, not footprints"
+
+    elytra_phantom:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Phantom Flight Elytra</bold></gradient>"
+      description:
+        - "<#C77DFF>Wings woven from lunar mist"
+        - "<#E0AAFF>★★★ <#9D4EDD>Every wanderer's dream"
+    totem_ghost:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Totem of Immortal Echo</bold></gradient>"
+      description:
+        - "<#7B2CBF>Life returns in a purple flash"
+    beacon_soul:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Beacon of Forgotten Souls</bold></gradient>"
+      description:
+        - "<#9D4EDD>Light worth entire empires"
+    trident_abyss:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Abyssal Storm Trident</bold></gradient>"
+      description:
+        - "<#C77DFF>Ocean thunder in your hands"
+    mace_crusher:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Mace of Ruin</bold></gradient>"
+      description:
+        - "<#7B2CBF>A blow that shakes reality"
+
+    netherite_block_crate:
+      name: "<gradient:#5A189A:#C77DFF><bold>Crate of Netherite Blocks</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 blocks of pure wealth"
+        - "<#E0AAFF>★★★ <#C77DFF>Ultra-premium"
+    emerald_block_crate:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Emerald Empire Chest</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 blocks — a fortune"
+    diamond_block_crate:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Diamond Treasury</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 blocks of radiant perfection"
+    gold_block_crate:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Golden Reserve</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 blocks of purple gold"
+    ancient_debris_bundle:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Ancient Debris Bundle</bold></gradient>"
+      description:
+        - "<#C77DFF>32 shards of a lost era"
+    netherite_ingot_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Netherite Glory Ingots</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 ingots of finest quality"
+
+    dragon_egg:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Dragon Shadow Egg</bold></gradient>"
+      description:
+        - "<#C77DFF>One of a kind"
+        - "<#E0AAFF>★★★★ <#9D4EDD>Absolute rarity"
+    nether_star_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Constellation of Nether Stars</bold></gradient>"
+      description:
+        - "<#7B2CBF>8 stars fallen and reborn"
+    dragon_head:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Purple Dragon Head</bold></gradient>"
+      description:
+        - "<#9D4EDD>A trophy that commands awe"
+    wither_skull_trio:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Trio of Doom Skulls</bold></gradient>"
+      description:
+        - "<#C77DFF>3 skulls — key to destruction"
+    end_crystal_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>End Crystal Bundle</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 crystals of pure energy"
+    dragon_breath_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Dragon's Breath</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 vials of legendary breath"
+
+    enchanted_golden_apple_crate:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Crate of Enchanted Golden Apples</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 apples of divine power"
+    golden_apple_crate:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Golden Harvest</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 apples — luxury healing"
+    heart_of_the_sea_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Hearts of the Abyssal Sea</bold></gradient>"
+      description:
+        - "<#5A189A>8 hearts of oceanic magic"
+    conduit_abyssal:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Abyssal Conduit</bold></gradient>"
+      description:
+        - "<#9D4EDD>Ocean power at your command"
+    sponge_bundle:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Sea Sponge Bundle</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 sponges — ocean rarity"
+
+    echo_shard_bundle:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Echo Shards</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 shards of a forgotten world"
+    recovery_compass:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Soul Return Compass</bold></gradient>"
+      description:
+        - "<#C77DFF>Points where you last fell"
+    heavy_core:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Heavy Core of Ruin</bold></gradient>"
+      description:
+        - "<#E0AAFF>★★★ <#C77DFF>Trial artifact"
+    breeze_rod_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Purple Wind Rods</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 rods of breeze magic"
+    trial_key_bundle:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Trial Key Bundle</bold></gradient>"
+      description:
+        - "<#7B2CBF>32 keys to hidden treasures"
+    ominous_trial_key_bundle:
+      name: "<gradient:#5A189A:#C77DFF><bold>Ominous Keys of Darkness</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 keys to dangerous rewards"
+        - "<#E0AAFF>★★★ <#C77DFF>Exclusive"
+    netherite_upgrade_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Netherite Upgrade Templates</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 templates of smithing mastery"
+
+    shulker_box_phantom:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Phantom Storage Shulker</bold></gradient>"
+      description:
+        - "<#7B2CBF>A wanderer's portable vault"
+    ender_chest_token:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Ender Chest of Eternity</bold></gradient>"
+      description:
+        - "<#C77DFF>Personal storage across worlds"
+    spawner_relic:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Spawner Relic</bold></gradient>"
+      description:
+        - "<#9D4EDD>An artifact that breaks the rules"
+        - "<#E0AAFF>★★★★ <#C77DFF>Forbidden relic"
+
+    music_disc_otherside:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Music Disc «Otherside»</bold></gradient>"
+      description:
+        - "<#9D4EDD>A melody from another dimension"
+        - "<#E0AAFF>★★★★ <#C77DFF>Collector's rarity"
+    music_disc_pigstep:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Music Disc «Pigstep»</bold></gradient>"
+      description:
+        - "<#7B2CBF>Legendary Nether beat"
+    music_disc_5:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Music Disc «5»</bold></gradient>"
+      description:
+        - "<#9D4EDD>Ancient secret composition"
+    music_disc_relic:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Music Disc «Relic»</bold></gradient>"
+      description:
+        - "<#C77DFF>Echo of lost civilizations"
+    goat_horn_soul:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Horn of Souls</bold></gradient>"
+      description:
+        - "<#7B2CBF>A call heard through the mist"
+
+    amethyst_shard_bundle:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Purple Quartz Shards</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 shards of amethyst magic"
+    pearlescent_froglight_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Pearlescent Froglights</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 lanterns of unearthly light"
+    sculk_catalyst_bundle:
+      name: "<gradient:#5A189A:#7B2CBF><bold>Sculk Catalysts</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 catalysts of dark evolution"
+    reinforced_deepslate_bundle:
+      name: "<gradient:#7B2CBF:#9D4EDD><bold>Reinforced Deepslate</bold></gradient>"
+      description:
+        - "<#C77DFF>32 blocks of unbreakable stone"
+    experience_bottle_crate:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Crate of Soul Experience</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 bottles of concentrated XP"
+    ghast_tear_bundle:
+      name: "<gradient:#E0AAFF:#C77DFF><bold>Phantom Ghast Tears</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 tears of purest magic"
+    blaze_rod_bundle:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Rods of Flame</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 rods of nether fire"
+    nether_wart_bundle:
+      name: "<gradient:#7B2CBF:#9D4EDD><bold>Nether Wart Bundle</bold></gradient>"
+      description:
+        - "<#C77DFF>64 wart — potion foundation"
+
+    copper_bulb_lux:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Luxury Copper Bulbs</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 bulbs of purple radiance"
+    gilded_blackstone_bundle:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Gilded Blackstone</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 blocks of bastion wealth"
+    soul_lantern_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Soul Lanterns</bold></gradient>"
+      description:
+        - "<#C77DFF>64 lanterns of phantom light"
+
+messages:
+  purchase_success: "<gradient:#9D4EDD:#E0AAFF>You claimed</gradient> <#E0AAFF>{item}</#E0AAFF> <#7B2CBF>for</#7B2CBF> <#C77DFF>{new_price}"
+  insufficient_funds: "<#9D4EDD>Not enough funds.</#9D4EDD> <#7B2CBF>Required:</#7B2CBF> <#E0AAFF>{new_price}"
+  inventory_full: "<#C77DFF>Free up inventory space."
+  currency_unavailable: "<#9D4EDD>Economy for this item is unavailable."
+  item_not_found: "<#7B2CBF>Item is not configured."
+  no_permission: "<#9D4EDD>No permission."
+  reload_success: "<gradient:#9D4EDD:#E0AAFF>SoulTraveler config reloaded."
+  player_only: "<#7B2CBF>Players only."
+  rotation_refreshed: "<#9D4EDD><italic>The mist thickens...</italic></#9D4EDD> <#7B2CBF>The wanderer brings new gifts."

@@ -1,0 +1,22 @@
+name: SoulTraveler
+version: '${version}'
+main: bm.b0b0b0.SoulTraveler.SoulTraveler
+api-version: '1.21'
+authors: [ b0b0b0 ]
+softdepend: [ Vault, PlayerPoints ]
+
+libraries:
+  - net.elytrium:serializer:1.1.1
+
+commands:
+  wanderer:
+    description: Открыть магазин Призрачного странника
+    aliases: [ prizrak, ghostwanderer ]
+
+permissions:
+  soultraveler.open:
+    description: Открыть магазин Призрачного странника
+    default: true
+  soultraveler.admin.reload:
+    description: Перезагрузить конфиг SoulTraveler
+    default: op

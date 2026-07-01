@@ -1,0 +1,299 @@
+gui:
+  wanderer:
+    title: "<gradient:#5A189A:#9D4EDD:#C77DFF><bold>✦ Призрачный странник ✦</bold></gradient>"
+    filler:
+      name: "<#3C096C> "
+      lore: []
+    glass:
+      name: "<#D946EF><bold>???</bold>"
+      lore:
+        - "<#9D4EDD>Туман сгущается вокруг артефакта..."
+        - "<#C026D3>Нажми — и узнаешь свою скидку"
+        - ""
+        - "<#A855F7><italic>Ценность непостижима</italic>"
+    sold:
+      name: "<#5A189A><italic>Приобретено</italic>"
+      lore:
+        - "<#7B2CBF>Дар уже забран странником"
+    revealed:
+      lore:
+        - ""
+        - "<#9D4EDD>Было: <strikethrough><#C084FC>{old_price}</strikethrough>"
+        - "<#D946EF>Сейчас: <bold>{new_price}</bold>"
+        - "<#A855F7>Скидка странника: <#D946EF>{discount}%"
+        - ""
+        - "<#C026D3>▶ Нажми, чтобы забрать"
+    info:
+      name: "<#C026D3><bold>✦ Огонёк странника ✦</bold>"
+      lore:
+        - "<#7E22CE><italic>Он появляется из тумана...</italic>"
+        - "<#9D4EDD>и исчезает, оставив редкие дары."
+        - ""
+        - "<#A855F7>Коснись пурпурной панели —"
+        - "<#D946EF>узнаешь свою личную скидку."
+        - ""
+        - "<#7E22CE>Дары сменятся через:"
+        - "<#D946EF><bold>{time_remaining}</bold>"
+        - ""
+        - "<#3C096C><italic>Не медли. Странник не ждёт.</italic>"
+      time_hours: "{hours}ч {minutes}м {seconds}с"
+      time_minutes: "{minutes}м {seconds}с"
+      time_seconds: "{seconds}с"
+
+shop:
+  items:
+    netherite_sword:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Клинок Забытых Эпох</bold></gradient>"
+      description:
+        - "<#7B2CBF>Лезвие, выкованное в тени Незера"
+        - "<#5A189A>★ <#C77DFF>Реликвия элитного яруса"
+    netherite_pickaxe:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Кирка Бездны</bold></gradient>"
+      description:
+        - "<#9D4EDD>Раскалывает мир с призрачной яростью"
+        - "<#5A189A>★ <#C77DFF>Для тех, кто копает глубже всех"
+    netherite_axe:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Топор Пурпурной Бури</bold></gradient>"
+      description:
+        - "<#7B2CBF>Каждый удар — эхо древней магии"
+    netherite_shovel:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Лопата Призрачных Песков</bold></gradient>"
+      description:
+        - "<#C77DFF>Инструмент коллекционеров редкостей"
+    netherite_helmet:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Шлем Странника Тумана</bold></gradient>"
+      description:
+        - "<#7B2CBF>Защита, что не поддаётся времени"
+        - "<#5A189A>★ <#E0AAFF>Элитная броня"
+    netherite_chestplate:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Нагрудник Вечной Ночи</bold></gradient>"
+      description:
+        - "<#9D4EDD>Сердце защищено пурпурной аурой"
+        - "<#C77DFF>★★★ <#E0AAFF>Легендарный доспех"
+    netherite_leggings:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Поножи Затмения</bold></gradient>"
+      description:
+        - "<#9D4EDD>Тьма обнимает каждый шаг"
+    netherite_boots:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Сапоги Эфирного Пути</bold></gradient>"
+      description:
+        - "<#7B2CBF>Шаги не оставляют следа — только зависть"
+
+    elytra_phantom:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Элитры Призрачного Полёта</bold></gradient>"
+      description:
+        - "<#C77DFF>Крылья, сотканные из лунного тумана"
+        - "<#9D4EDD>★★★ <#E0AAFF>Мечта каждого странника"
+    totem_ghost:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Тотем Бессмертного Эха</bold></gradient>"
+      description:
+        - "<#7B2CBF>Жизнь возвращается с пурпурной вспышкой"
+        - "<#5A189A>★★ <#C77DFF>Страховка от смерти"
+    beacon_soul:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Маяк Душ Забвения</bold></gradient>"
+      description:
+        - "<#9D4EDD>Свет, за который платят целые империи"
+    trident_abyss:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Трезубец Бездонной Бури</bold></gradient>"
+      description:
+        - "<#C77DFF>Гром океана в твоих руках"
+    mace_crusher:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Булава Сокрушения</bold></gradient>"
+      description:
+        - "<#7B2CBF>Удар, от которого дрожит реальность"
+
+    netherite_block_crate:
+      name: "<gradient:#5A189A:#C77DFF><bold>Ящик Незеритовых Блоков</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 блоков чистейшего богатства"
+        - "<#E0AAFF>★★★ <#C77DFF>Ультра-премиум ресурс"
+    emerald_block_crate:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Сундук Изумрудной Империи</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 блока — целое состояние"
+    diamond_block_crate:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Алмазная Казна</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 блока сияющего совершенства"
+    gold_block_crate:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Золотой Резерв</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 блока — пурпурное золото"
+    ancient_debris_bundle:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Пучок Древних Обломков</bold></gradient>"
+      description:
+        - "<#C77DFF>32 осколка забытой эпохи"
+    netherite_ingot_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Слитки Незеритовой Славы</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 слитков высшего качества"
+
+    dragon_egg:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Яйцо Драконьей Тени</bold></gradient>"
+      description:
+        - "<#C77DFF>Единственное в своём роде"
+        - "<#E0AAFF>★★★★ <#9D4EDD>Абсолютная редкость"
+    nether_star_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Созвездие Незер-звёзд</bold></gradient>"
+      description:
+        - "<#7B2CBF>8 звёзд, погасших и возрождённых"
+    dragon_head:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Голова Пурпурного Дракона</bold></gradient>"
+      description:
+        - "<#9D4EDD>Трофей, что внушает трепет"
+    wither_skull_trio:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Трио Черепов Погибели</bold></gradient>"
+      description:
+        - "<#C77DFF>3 черепа — ключ к разрушению"
+    end_crystal_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Пучок Кристаллов Края</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 кристаллов чистой энергии"
+    dragon_breath_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Дыхание Дракона</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 флакона легендарного дыхания"
+
+    enchanted_golden_apple_crate:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Короб Зачарованных Золотых Яблок</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 яблок божественной силы"
+    golden_apple_crate:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Золотой Урожай</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 яблока — роскошь лечения"
+    heart_of_the_sea_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Сердца Морской Бездны</bold></gradient>"
+      description:
+        - "<#5A189A>8 сердец океанической магии"
+    conduit_abyssal:
+      name: "<gradient:#7B2CBF:#C77DFF><bold>Морской Проводник Бездны</bold></gradient>"
+      description:
+        - "<#9D4EDD>Сила океана под твоим командованием"
+    sponge_bundle:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Пучок Морских Губок</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 губок — редкость океанов"
+
+    echo_shard_bundle:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Осколки Эха</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 осколка звука забытого мира"
+    recovery_compass:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Компас Возвращения Души</bold></gradient>"
+      description:
+        - "<#C77DFF>Указывает путь туда, где ты пал"
+    heavy_core:
+      name: "<gradient:#5A189A:#9D4EDD:#E0AAFF><bold>Тяжёлое Ядро Разрушения</bold></gradient>"
+      description:
+        - "<#C77DFF>★★★ <#E0AAFF>Артефакт испытаний"
+    breeze_rod_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Стержни Пурпурного Ветра</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 стержней бризовой магии"
+    trial_key_bundle:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Связка Ключей Испытаний</bold></gradient>"
+      description:
+        - "<#7B2CBF>32 ключа к сокровищам"
+    ominous_trial_key_bundle:
+      name: "<gradient:#5A189A:#C77DFF><bold>Зловещие Ключи Тьмы</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 ключей к опасным наградам"
+        - "<#E0AAFF>★★★ <#C77DFF>Эксклюзив"
+    netherite_upgrade_bundle:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Шаблоны Незеритового Возвышения</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 шаблонов кузнечного мастерства"
+
+    shulker_box_phantom:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Шалкер Призрачного Хранилища</bold></gradient>"
+      description:
+        - "<#7B2CBF>Портативная казна странника"
+    ender_chest_token:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Эндер-сундук Вечности</bold></gradient>"
+      description:
+        - "<#C77DFF>Личное хранилище сквозь миры"
+    spawner_relic:
+      name: "<gradient:#5A189A:#C77DFF:#E0AAFF><bold>Реликвия Спавнера</bold></gradient>"
+      description:
+        - "<#9D4EDD>Артефакт, что нарушает законы мира"
+        - "<#E0AAFF>★★★★ <#C77DFF>Запретная реликвия"
+
+    music_disc_otherside:
+      name: "<gradient:#5A189A:#E0AAFF><bold>Пластинка «Otherside»</bold></gradient>"
+      description:
+        - "<#9D4EDD>Мелодия из другого измерения"
+        - "<#C77DFF>★★★★ <#E0AAFF>Коллекционная редкость"
+    music_disc_pigstep:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Пластинка «Pigstep»</bold></gradient>"
+      description:
+        - "<#7B2CBF>Легендарный бит Незера"
+    music_disc_5:
+      name: "<gradient:#7B2CBF:#E0AAFF><bold>Пластинка «5»</bold></gradient>"
+      description:
+        - "<#9D4EDD>Тайная композиция древних"
+    music_disc_relic:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Пластинка «Relic»</bold></gradient>"
+      description:
+        - "<#C77DFF>Эхо забытых цивилизаций"
+    goat_horn_soul:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Рог Души</bold></gradient>"
+      description:
+        - "<#7B2CBF>Зов, что слышен сквозь туман"
+
+    amethyst_shard_bundle:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Осколки Пурпурного Кварца</bold></gradient>"
+      description:
+        - "<#9D4EDD>64 осколка аметистовой магии"
+    pearlescent_froglight_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Жемчужные Лягушачьи Фонари</bold></gradient>"
+      description:
+        - "<#7B2CBF>16 фонарей неземного света"
+    sculk_catalyst_bundle:
+      name: "<gradient:#5A189A:#7B2CBF><bold>Катализаторы Скалка</bold></gradient>"
+      description:
+        - "<#9D4EDD>8 катализаторов тёмной эволюции"
+    reinforced_deepslate_bundle:
+      name: "<gradient:#7B2CBF:#9D4EDD><bold>Укреплённый Глубинный Сланец</bold></gradient>"
+      description:
+        - "<#C77DFF>32 блока несокрушимой породы"
+    experience_bottle_crate:
+      name: "<gradient:#9D4EDD:#C77DFF><bold>Короб Опыта Душ</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 пузырька концентрированного опыта"
+    ghast_tear_bundle:
+      name: "<gradient:#E0AAFF:#C77DFF><bold>Слёзы Призрачного Гаста</bold></gradient>"
+      description:
+        - "<#9D4EDD>16 слёз чистейшей магии"
+    blaze_rod_bundle:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Стержни Пламени</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 стержня адского огня"
+    nether_wart_bundle:
+      name: "<gradient:#7B2CBF:#9D4EDD><bold>Незерский Нарост</bold></gradient>"
+      description:
+        - "<#C77DFF>64 нароста — основа зелий"
+
+    copper_bulb_lux:
+      name: "<gradient:#C77DFF:#E0AAFF><bold>Медные Лампы Роскоши</bold></gradient>"
+      description:
+        - "<#9D4EDD>32 лампы пурпурного сияния"
+    gilded_blackstone_bundle:
+      name: "<gradient:#5A189A:#9D4EDD><bold>Позолоченный Чернокамень</bold></gradient>"
+      description:
+        - "<#7B2CBF>64 блока бастиона богатства"
+    soul_lantern_bundle:
+      name: "<gradient:#9D4EDD:#E0AAFF><bold>Фонари Душ</bold></gradient>"
+      description:
+        - "<#C77DFF>64 фонаря призрачного света"
+
+messages:
+  purchase_success: "<gradient:#9D4EDD:#E0AAFF>Вы забрали</gradient> <#E0AAFF>{item}</#E0AAFF> <#7B2CBF>за</#7B2CBF> <#C77DFF>{new_price}"
+  insufficient_funds: "<#9D4EDD>Недостаточно средств.</#9D4EDD> <#7B2CBF>Нужно:</#7B2CBF> <#E0AAFF>{new_price}"
+  inventory_full: "<#C77DFF>Освободите место в инвентаре."
+  currency_unavailable: "<#9D4EDD>Экономика для этого товара недоступна."
+  item_not_found: "<#7B2CBF>Товар не настроен в конфиге."
+  no_permission: "<#9D4EDD>Нет доступа."
+  reload_success: "<gradient:#9D4EDD:#E0AAFF>Конфиг SoulTraveler перезагружен."
+  player_only: "<#7B2CBF>Команда только для игроков."
+  rotation_refreshed: "<#9D4EDD><italic>Туман сгустился...</italic></#9D4EDD> <#7B2CBF>Странник принёс новые дары."
